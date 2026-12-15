@@ -1,4 +1,5 @@
 import './Hero.css'
+import { Link } from 'react-router-dom'
 
 export default function Hero() {
   return (
@@ -21,12 +22,12 @@ export default function Hero() {
           </p>
 
           <div className="hero-section__links">
-            <a className="hero-section__primary-link" href="#cadastro">
+            <Link className="hero-section__primary-link" to="/cadastro">
               Cadastre-se para jogar
-            </a>
-            <a className="hero-section__secondary-link" href="#modalidades">
+            </Link>
+            <Link className="hero-section__secondary-link" to="#modalidades">
               Conheça os esportes
-            </a>
+            </Link>
           </div>
         </div>
 

@@ -1,23 +1,25 @@
 import logo from '../../assets/logo.png'
+import { Link } from 'react-router-dom'
 import './Header.css'
 
 export default function Header() {
   return (
     <header className="site-header">
       <div className="site-header__inner">
-        <a className="site-header__brand" href="#sobre" aria-label="SandSports - início">
+        <Link className="site-header__brand" to="/#sobre" aria-label="SandSports - início">
           <img className="site-header__brand-icon" src={logo} alt="" aria-hidden="true" />
           <span className="site-header__brand-name">
             SAND<span>SPORTS</span>
           </span>
-        </a>
+        </Link>
 
         <div className="site-header__actions">
           <nav className="site-header__nav" aria-label="Navegação principal">
-            <a href="#sobre">Sobre</a>
-            <a href="#modalidades">Modalidades</a>
+            <Link to="/#sobre">Início</Link>
+            <Link to="/#modalidades">Modalidades</Link>
+            <Link to="/clima">Clima</Link>
           </nav>
-          <a className="site-header__cta" href="#cadastro">Cadastre-se</a>
+          <Link className="site-header__cta" to="/cadastro">Cadastro</Link>
         </div>
       </div>
     </header>

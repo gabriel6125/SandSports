@@ -101,14 +101,25 @@
 @media (max-width: 640px) {
   .site-header__inner {
     width: min(100% - 1.5rem, 72rem);
+    flex-wrap: wrap;
     gap: 0.75rem;
   }
 
   .site-header__actions {
+    flex: 1 0 100%;
+    justify-content: space-between;
     gap: 0.75rem;
   }
 
   .site-header__nav {
-    display: none;
+    flex: 1;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .site-header__cta {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
   }
 }
