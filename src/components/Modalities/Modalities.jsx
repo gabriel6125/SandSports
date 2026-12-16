@@ -1,6 +1,9 @@
+// Importa o ícone usado no final de cada card.
 import { ChevronRight } from 'lucide-react'
+// Importa os estilos da seção de modalidades.
 import './Modalities.css'
 
+// Recebe a lista de modalidades e cria um card para cada item.
 export default function Modalities({ modalities }) {
   return (
     <section id="modalidades" className="modalities-section">

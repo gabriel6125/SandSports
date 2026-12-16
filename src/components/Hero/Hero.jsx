@@ -1,6 +1,9 @@
+// Importa os estilos exclusivos da seção principal.
 import './Hero.css'
+// Importa o componente de navegação usado nos botões.
 import { Link } from 'react-router-dom'
 
+// Componente responsável pelo banner principal da página inicial.
 export default function Hero() {
   return (
     <section id="sobre" className="hero-section">
