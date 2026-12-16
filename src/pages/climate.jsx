@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
-import axios from 'axios'
 import { CloudSun, Droplets, MapPin, RotateCw, Thermometer, Wind } from 'lucide-react'
 import './climate.css'
+import weatherFetch from '../axios/config'
 
 const weatherDescriptions = {
   0: 'Céu limpo',
@@ -35,7 +35,6 @@ const weatherDescriptions = {
 }
 
 const unsuitableWeatherCodes = new Set([61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99])
-const weatherUrl = 'https://api.open-meteo.com/v1/forecast'
 const location = {
   latitude: -5.2715,
   longitude: -38.2725,
@@ -71,7 +70,7 @@ export default function ClimatePage() {
       setError('')
 
       try {
-        const response = await axios.get(weatherUrl, {
+        const response = await weatherFetch.get('/v1/forecast', {
           params: {
             ...location,
             current: 'temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m',

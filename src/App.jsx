@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import { createBrowserRouter, Outlet, RouterProvider, useLocation } from 'react-router-dom'
 import './App.css'
 import Footer from './components/Footer/Footer'
-import Header from './components/Header/Header'
+import Navbar from './components/Navbar/Navbar'
 import RegistrationPage from './pages/registration.jsx'
 import ClimatePage from './pages/climate.jsx'
 import Home from './pages/home.jsx'
@@ -23,7 +23,7 @@ function RootLayout() {
   return (
     <div className="home-page">
       <ScrollToHash />
-      <Header />
+      <Navbar />
       <main>
         <Outlet />
       </main>

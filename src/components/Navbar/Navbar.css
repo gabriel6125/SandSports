@@ -1,4 +1,4 @@
-.site-header {
+.navbar {
   position: sticky;
   top: 0;
   z-index: 50;
@@ -8,7 +8,7 @@
   backdrop-filter: blur(12px);
 }
 
-.site-header__inner {
+.navbar__inner {
   width: min(100% - 2rem, 72rem);
   min-height: 4.25rem;
   margin: 0 auto;
@@ -18,66 +18,66 @@
   gap: 1.5rem;
 }
 
-.site-header__brand,
-.site-header__actions,
-.site-header__nav {
+.navbar__brand,
+.navbar__actions,
+.navbar__links {
   display: flex;
   align-items: center;
 }
 
-.site-header__brand {
+.navbar__brand {
   gap: 0.5rem;
   color: #0f172a;
   text-decoration: none;
 }
 
-.site-header__brand-icon {
+.navbar__brand-icon {
   width: 2.5rem;
   height: 2.5rem;
   object-fit: contain;
   transition: transform 200ms ease;
 }
 
-.site-header__brand:hover .site-header__brand-icon {
+.navbar__brand:hover .navbar__brand-icon {
   transform: scale(1.05);
 }
 
-.site-header__brand-name {
+.navbar__brand-name {
   font-size: 1.25rem;
   font-weight: 800;
   letter-spacing: -0.025em;
   transition: color 200ms ease;
 }
 
-.site-header__brand-name span {
+.navbar__brand-name span {
   color: #f97316;
 }
 
-.site-header__brand:hover .site-header__brand-name {
+.navbar__brand:hover .navbar__brand-name {
   color: #ea580c;
 }
 
-.site-header__actions {
+.navbar__actions {
   gap: 1.5rem;
 }
 
-.site-header__nav {
+.navbar__links {
   gap: 2rem;
   font-size: 0.875rem;
   font-weight: 500;
 }
 
-.site-header__nav a {
+.navbar__links a {
   color: #475569;
   text-decoration: none;
   transition: color 200ms ease;
 }
 
-.site-header__nav a:hover {
+.navbar__links a:hover {
   color: #f97316;
 }
 
-.site-header__cta {
+.navbar__cta {
   padding: 0.625rem 1.25rem;
   border-radius: 999px;
   background: #f97316;
@@ -89,36 +89,36 @@
   transition: background 200ms ease, transform 200ms ease, box-shadow 200ms ease;
 }
 
-.site-header__cta:hover {
+.navbar__cta:hover {
   background: #ea580c;
   box-shadow: 0 7px 18px rgb(249 115 22 / 35%);
 }
 
-.site-header__cta:active {
+.navbar__cta:active {
   transform: scale(0.96);
 }
 
 @media (max-width: 640px) {
-  .site-header__inner {
+  .navbar__inner {
     width: min(100% - 1.5rem, 72rem);
     flex-wrap: wrap;
     gap: 0.75rem;
   }
 
-  .site-header__actions {
+  .navbar__actions {
     flex: 1 0 100%;
     justify-content: space-between;
     gap: 0.75rem;
   }
 
-  .site-header__nav {
+  .navbar__links {
     flex: 1;
     justify-content: space-between;
     gap: 0.5rem;
     font-size: 0.75rem;
   }
 
-  .site-header__cta {
+  .navbar__cta {
     padding: 0.5rem 0.75rem;
     font-size: 0.75rem;
   }
