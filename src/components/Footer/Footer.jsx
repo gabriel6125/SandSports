@@ -1,13 +1,8 @@
-// Importa os ícones sociais exibidos no rodapé.
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
-// Importa o ícone usado para representar a localização.
 import { FaLocationDot } from "react-icons/fa6";
-// Importa o logotipo usado no rodapé.
 import logo from '../../assets/logo.png'
-// Importa os estilos do rodapé.
 import './Footer.css'
 
-// Componente responsável pelo rodapé compartilhado pela aplicação.
 export default function Footer() {
   return (
     <footer className="site-footer">

@@ -1,11 +1,7 @@
-// Importa o ícone usado pelo Beach Tennis.
 import beachTennisIcon from '../assets/beach_tenis.png'
-// Importa o ícone usado pelo Futevôlei.
 import futevoleiIcon from '../assets/futevõlei.png'
-// Importa o ícone usado pelo Vôlei de Praia.
 import voleiIcon from '../assets/volei_de_praia.png'
 
-// Lista de modalidades exibidas na página inicial e no formulário.
 export const modalities = [
   {
     value: 'beach-tennis',
